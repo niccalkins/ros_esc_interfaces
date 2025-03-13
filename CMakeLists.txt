@@ -7,6 +7,7 @@ endif()
 
 # find dependencies
 find_package(ament_cmake REQUIRED)
+find_package(geometry_msgs REQUIRED)
 find_package(rclpy REQUIRED)
 
 # for creating the custom messages in the msg folder
@@ -19,6 +20,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/StampedFloat64.msg"
   "msg/StampedFloat64MultiArray.msg"
   "msg/StampedString.msg"
+  "msg/StampedTransformMultiArray.msg"
 
   # add custom services from srv folder here
   # example: "srv/Example.srv"
@@ -26,9 +28,10 @@ rosidl_generate_interfaces(${PROJECT_NAME}
 
   
   # add any packages that the above messages depend on here
-  DEPENDENCIES
   # for example, in the case that one of the above messages depended
   # on a geometry message, write this below: geometry_msgs
+  DEPENDENCIES
+  geometry_msgs
  )
 ament_export_dependencies(rosidl_default_runtime)
 
