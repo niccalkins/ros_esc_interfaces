@@ -55,5 +55,5 @@ Please ensure that ROS created the custom services correctly by using the follow
 user@machine:~$ cd ~/ros2_ws
 user@machine:~$ colcon build --packages-select ros_esc_interfaces
 user@machine:~$ source install/setup.bash
-user@machine:~$ ros2 interface show ros_esc_interfaces/src/{custom_srv_name}
+user@machine:~$ ros2 interface show ros_esc_interfaces/srv/{custom_srv_name}
 ```
