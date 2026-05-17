@@ -1,4 +1,4 @@
-# ROS ESC
+# ROS ESC Interfaces
 
 This package contains custom ROS2 messages and services built to run with nodes 
 in the ros_esc package. This package is built as an ament_cmake package which is the
